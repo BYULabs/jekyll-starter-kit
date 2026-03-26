@@ -1,0 +1,27 @@
+{
+  "name": "jekyll-site",
+  "version": "1.0.0",
+  "description": "Jekyll Site",
+  "scripts": {
+    "dev": "tailwindcss -i ./assets/css/input.css -o ./assets/css/output.css --watch",
+    "build": "tailwindcss -i ./assets/css/input.css -o ./assets/css/output.css --minify",
+    "jekyll:dev": "bundle exec jekyll serve --livereload",
+    "jekyll:build": "bundle exec jekyll build",
+    "start": "npm run dev & npm run jekyll:dev"
+  },
+  "keywords": [
+    "website",
+    "tailwindcss",
+    "jekyll"
+  ],
+  "author": "Sebastian Iturralde",
+  "license": "MIT",
+  "devDependencies": {
+    "autoprefixer": "^10.4.16",
+    "postcss": "^8.4.32",
+    "tailwindcss": "^3.4.1"
+  },
+  "dependencies": {
+    "yaml": "^2.8.2"
+  }
+}
